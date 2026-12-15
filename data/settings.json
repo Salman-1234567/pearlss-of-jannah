@@ -1,0 +1,40 @@
+{
+  "siteName": "Pearls of Jannah",
+  "tagline": "Elegance in Every Pearl",
+  "logoText": "PEARLS OF JANNAH",
+  "logoSubtext": "",
+  "contactEmail": "hello@pearlpurse.com",
+  "contactPhone": "+91 9966621021",
+  "whatsapp": "https://wa.me/917303321019",
+  "instagram": "https://www.instagram.com/pearlsofjannah0?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==",
+  "address": "Mumbai, Maharashtra, India",
+  "businessHours": "Mon – Sun, 08:00 AM – 12:00 AM",
+  "currency": "INR",
+  "shippingPolicy": "Complimentary shipping is available on orders above ₹999. Orders are typically processed within 1-2 business days and delivered within 3-7 business days depending on location.",
+  "returnPolicy": "If you are not fully satisfied with your purchase, please contact our support team within 7 days of delivery. Items must be unused and in original condition.",
+  "privacyPolicy": "At Pearl Purse, we respect your privacy and are committed to protecting your personal information. We collect information you provide during orders or newsletter signup to process orders and share updates you opt into. We do not sell your personal data.",
+  "termsAndConditions": "By accessing this website, you agree to our terms. Prices are listed in INR. Orders are subject to availability and confirmation. Delivery timelines may vary by location.",
+  "seo": {
+    "metaTitle": "PEARL PURSE | Premium Handbags",
+    "metaDescription": "Discover premium women's handbags by Pearl Purse. Elegant totes, shoulder bags, sling bags, and clutches crafted for modern style.",
+    "ogImage": "/uploads/products/1797326332093-whatsapp-image-2026-12-10-at-3.32.31-pm.jpg"
+  },
+  "shipping": {
+    "freeAbove": 999,
+    "charge": 99
+  },
+  "whatsappSettings": {
+    "number": "917303321019",
+    "orderMessageTemplate": "Hello Pearl Purse! I would like to place an order.\n\n*ORDER DETAILS*\nOrder Reference: {ORDER_ID}\n\n*CUSTOMER DETAILS*\nName: {CUSTOMER_NAME}\nMobile: {MOBILE_NUMBER}\nWhatsApp: {WHATSAPP_NUMBER}\n\n*DELIVERY ADDRESS*\nHouse/Flat: {HOUSE_NUMBER}\nBuilding/Street: {STREET}\nArea: {AREA}\nCity: {CITY}\nState: {STATE}\nPincode: {PINCODE}\nLandmark: {LANDMARK}\n\n*PRODUCT DETAILS*\n{PRODUCT_LIST}\n\nSubtotal: ₹{SUBTOTAL}\nShipping: ₹{SHIPPING}\n*TOTAL AMOUNT: ₹{TOTAL}*\n\nPayment Method: Cash on Delivery\n\nPlease confirm my order and delivery availability.\n\nThank you!",
+    "enquiryMessage": "Hello Pearl Purse! I am interested in {PRODUCT_NAME}. Please share availability and delivery details.",
+    "floatingButton": {
+      "enabled": true,
+      "position": "bottom-right",
+      "label": "Chat with us"
+    }
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/pearlsofjannah0?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==",
+    "whatsapp": "https://wa.me/917303321019"
+  }
+}

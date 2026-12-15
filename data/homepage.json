@@ -1,0 +1,88 @@
+{
+  "announcement": {
+    "enabled": true,
+    "text": "COMPLIMENTARY SHIPPING ON ORDERS ABOVE ₹999",
+    "backgroundColor": "#2A211B",
+    "textColor": "#EFE7DA"
+  },
+  "hero": {
+    "eyebrow": "The Signature Collection",
+    "heading": "Elegance in Every Carry.",
+    "subheading": "Discover handbags that define your style, elevate your everyday and make every moment unforgettable.",
+    "primaryButtonText": "Shop Collection",
+    "primaryButtonLink": "#new-arrivals",
+    "secondaryButtonText": "Explore New Arrivals",
+    "secondaryButtonLink": "#new-arrivals",
+    "desktopImage": "/uploads/products/1797326332093-whatsapp-image-2026-12-10-at-3.32.31-pm.jpg",
+    "mobileImage": "/uploads/products/1797326332093-whatsapp-image-2026-12-10-at-3.32.31-pm.jpg"
+  },
+  "shopByCategory": {
+    "enabled": true,
+    "eyebrow": "Curated for You",
+    "heading": "Shop by Category",
+    "subheading": "Find the silhouette that speaks to your style."
+  },
+  "newArrivals": {
+    "enabled": true,
+    "eyebrow": "The Latest",
+    "heading": "New Arrivals"
+  },
+  "bestSellers": {
+    "enabled": true,
+    "eyebrow": "Most Loved",
+    "heading": "Best Sellers",
+    "subheading": "The pieces our customers can’t stop carrying."
+  },
+  "brandStory": {
+    "enabled": true,
+    "eyebrow": "Our Story",
+    "heading": "Designed to Make Every Moment Beautiful.",
+    "text": "At Pearl Purse, we believe a handbag is more than an accessory. It is an expression of individuality, elegance and confidence. Each piece in our collection is thoughtfully curated to complement the modern woman — graceful in detail, timeless in form, and made to be carried with pride.",
+    "text2": "From everyday essentials to statement pieces for life’s special occasions, we craft handbags that feel as beautiful as they look.",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=80",
+    "buttonText": "Discover the Collection",
+    "buttonLink": "#new-arrivals"
+  },
+  "promoBanner": {
+    "enabled": true,
+    "eyebrow": "The Edit",
+    "heading": "Your Style. Your Statement.",
+    "text": "Find the perfect handbag for every occasion.",
+    "buttonText": "Shop Now",
+    "buttonLink": "#new-arrivals",
+    "image": "https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&fit=crop&w=1600&q=80"
+  },
+  "whyChooseUs": {
+    "enabled": true,
+    "eyebrow": "The Pearl Promise",
+    "heading": "Why Choose Pearl Purse?",
+    "items": [
+      {
+        "title": "Premium Quality",
+        "text": "Crafted with fine materials and attention to every detail for a lasting finish."
+      },
+      {
+        "title": "Elegant Designs",
+        "text": "Timeless silhouettes designed to elevate every outfit, every day."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Shop with confidence through safe and trusted payment options."
+      },
+      {
+        "title": "Customer Satisfaction",
+        "text": "Dedicated support and a seamless experience, from browse to doorstep."
+      }
+    ]
+  },
+  "newsletter": {
+    "enabled": true,
+    "eyebrow": "Join the Club",
+    "heading": "Join the Pearl Purse Club",
+    "text": "Be the first to discover new collections, exclusive offers and timeless styles."
+  },
+  "footer": {
+    "brandDescription": "Elegance in every carry. Premium handbags crafted for the modern woman.",
+    "copyright": "© 2026 Pearl Purse. All rights reserved."
+  }
+}

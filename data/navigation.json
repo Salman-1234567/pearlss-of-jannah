@@ -1,0 +1,10 @@
+{
+  "header": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Shop All", "href": "#new-arrivals", "filter": "all" },
+    { "label": "New Arrivals", "href": "#new-arrivals", "filter": "new" },
+    { "label": "Best Sellers", "href": "#best-sellers" },
+    { "label": "About Us", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "orderId": "PP2615841672",
+    "customerName": "Salman Furniturewala",
+    "email": "salmanfurniturewala888@gmail.com",
+    "phone": "07303321019",
+    "address": "80/82 Narayan Dhuru Street, Zubeda Castle, 1st Floor, Room No 1 Mumbai 400003",
+    "city": "Mumbai",
+    "pincode": "400003",
+    "items": [
+      {
+        "id": "pp-02",
+        "name": "The Sienna Shoulder",
+        "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&h=1125&q=80",
+        "qty": 1,
+        "price": 2999,
+        "lineTotal": 2999
+      }
+    ],
+    "subtotal": 2999,
+    "shipping": 0,
+    "total": 2999,
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Paid",
+    "status": "Confirmed",
+    "notes": "",
+    "id": "order-mxohl7ip-zoviw",
+    "createdAt": "2026-12-15T09:15:58.417Z",
+    "updatedAt": "2026-12-15T12:13:21.128Z",
+    "stockDeducted": true,
+    "whatsappStatus": "Confirmed by admin",
+    "confirmedAt": "2026-12-15T12:13:17.144Z"
+  }
+]
