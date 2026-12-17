@@ -4529,5 +4529,32 @@
     "seoDescription": "Shop Product 98 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:37:07.390Z",
     "updatedAt": "2026-12-17T12:37:07.390Z"
+  },
+  {
+    "id": "pp-99",
+    "name": "Product 99",
+    "slug": "product-99",
+    "category": "sling",
+    "categoryLabel": "Sling Bag",
+    "price": 800,
+    "originalPrice": 800,
+    "salePrice": 600,
+    "badge": null,
+    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Hands-free style for life on the move.",
+    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-99.jpeg",
+    "images": [
+      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-99.jpeg"
+    ],
+    "alt": "Pearl handbag 99",
+    "sku": "PP-IMP-099",
+    "stock": 29,
+    "enabled": true,
+    "isNew": false,
+    "isBestseller": false,
+    "displayOrder": 99,
+    "seoTitle": "Product 99 | Pearl Purse",
+    "seoDescription": "Shop Product 99 by Pearl Purse. A handmade pearl/beaded handbag.",
+    "createdAt": "2026-12-17T12:37:12.497Z",
+    "updatedAt": "2026-12-17T12:37:12.497Z"
   }
 ]
