@@ -911,5 +911,32 @@
     "seoDescription": "Shop Product 24 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:24:35.101Z",
     "updatedAt": "2026-12-17T12:24:35.101Z"
+  },
+  {
+    "id": "pp-25",
+    "name": "Product 25",
+    "slug": "product-25",
+    "category": "tote",
+    "categoryLabel": "Tote Bag",
+    "price": 800,
+    "originalPrice": 800,
+    "salePrice": 600,
+    "badge": "New",
+    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Spacious silhouettes for everyday elegance.",
+    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-25.jpeg",
+    "images": [
+      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-25.jpeg"
+    ],
+    "alt": "Pearl handbag 25",
+    "sku": "PP-IMP-025",
+    "stock": 15,
+    "enabled": true,
+    "isNew": false,
+    "isBestseller": false,
+    "displayOrder": 25,
+    "seoTitle": "Product 25 | Pearl Purse",
+    "seoDescription": "Shop Product 25 by Pearl Purse. A handmade pearl/beaded handbag.",
+    "createdAt": "2026-12-17T12:24:40.231Z",
+    "updatedAt": "2026-12-17T12:24:40.231Z"
   }
 ]
