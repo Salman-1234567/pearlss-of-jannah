@@ -52,13 +52,13 @@
     "name": "d",
     "slug": "d",
     "description": "",
-    "image": "",
+    "image": "https://images.unsplash.com/photo-1564422167509-4f8763ff046e?auto=format&fit=crop&w=900&q=80",
     "enabled": true,
     "displayOrder": 99,
     "seoTitle": "",
     "seoDescription": "",
     "id": "cat-mxrbemmr-ky15f",
     "createdAt": "2026-12-17T08:46:12.243Z",
-    "updatedAt": "2026-12-17T08:46:12.243Z"
+    "updatedAt": "2026-12-17T11:28:47.230Z"
   }
 ]
