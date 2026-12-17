@@ -3962,5 +3962,32 @@
     "seoDescription": "Shop Product 77 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:35:15.111Z",
     "updatedAt": "2026-12-17T12:35:15.111Z"
+  },
+  {
+    "id": "pp-78",
+    "name": "Product 78",
+    "slug": "product-78",
+    "category": "shoulder",
+    "categoryLabel": "Shoulder Bag",
+    "price": 800,
+    "originalPrice": 800,
+    "salePrice": 600,
+    "badge": null,
+    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Timeless shapes designed to be carried with ease.",
+    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-78.jpeg",
+    "images": [
+      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-78.jpeg"
+    ],
+    "alt": "Pearl handbag 78",
+    "sku": "PP-IMP-078",
+    "stock": 28,
+    "enabled": true,
+    "isNew": false,
+    "isBestseller": false,
+    "displayOrder": 78,
+    "seoTitle": "Product 78 | Pearl Purse",
+    "seoDescription": "Shop Product 78 by Pearl Purse. A handmade pearl/beaded handbag.",
+    "createdAt": "2026-12-17T12:35:19.776Z",
+    "updatedAt": "2026-12-17T12:35:19.776Z"
   }
 ]
