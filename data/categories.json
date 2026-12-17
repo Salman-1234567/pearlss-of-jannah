@@ -47,5 +47,18 @@
     "id": "cat-mxohjuvm-j5i78",
     "createdAt": "2026-12-15T09:14:55.378Z",
     "updatedAt": "2026-12-15T09:14:55.378Z"
+  },
+  {
+    "name": "d",
+    "slug": "d",
+    "description": "",
+    "image": "",
+    "enabled": true,
+    "displayOrder": 99,
+    "seoTitle": "",
+    "seoDescription": "",
+    "id": "cat-mxrbemmr-ky15f",
+    "createdAt": "2026-12-17T08:46:12.243Z",
+    "updatedAt": "2026-12-17T08:46:12.243Z"
   }
 ]
