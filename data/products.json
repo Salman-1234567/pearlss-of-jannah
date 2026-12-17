@@ -233,5 +233,31 @@
     "id": "pp-mxoryw3j-fkv29",
     "createdAt": "2026-12-15T14:06:32.959Z",
     "updatedAt": "2026-12-15T14:06:32.959Z"
+  },
+  {
+    "name": "as",
+    "slug": "ds",
+    "category": "tote",
+    "categoryLabel": "Tote Bags",
+    "regularPrice": 4455,
+    "salePrice": 454,
+    "price": 454,
+    "originalPrice": 4455,
+    "badge": null,
+    "description": "",
+    "image": "",
+    "images": [],
+    "alt": "as",
+    "sku": "",
+    "stock": 0,
+    "enabled": true,
+    "isNew": false,
+    "isBestseller": false,
+    "displayOrder": 99,
+    "seoTitle": "",
+    "seoDescription": "",
+    "id": "pp-mxri73y8-d4hiw",
+    "createdAt": "2026-12-17T11:56:18.752Z",
+    "updatedAt": "2026-12-17T11:56:18.752Z"
   }
 ]
