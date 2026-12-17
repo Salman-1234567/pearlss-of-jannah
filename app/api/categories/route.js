@@ -21,9 +21,15 @@ export async function POST(req) {
     const body = await req.json().catch(() => ({}));
     if (!body.name || !String(body.name).trim()) return error('Category name is required.');
 
-    const category = await createRecord('categories.json', {
+    // Unique slug validation
+    const categories = await getCollection('categories.json');
+    const slug = body.slug ? slugify(body.slug) : slugify(body.name);
+    const existingCategory = categories.find((c) => String(c.slug) === slug || String(c.name).toLowerCase() === String(body.name).toLowerCase());
+    if (existingCategory) return error(`A category with name "${existingCategory.name}" or slug "${existingCategory.slug}" already exists.`);
+
+    const newCategory = await createRecord('categories.json', {
       name: String(body.name).trim(),
-      slug: body.slug ? slugify(body.slug) : slugify(body.name),
+      slug,
       description: String(body.description || '').trim(),
       image: String(body.image || '').trim(),
       enabled: body.enabled !== false,
@@ -31,9 +37,50 @@ export async function POST(req) {
       seoTitle: String(body.seoTitle || '').trim(),
       seoDescription: String(body.seoDescription || '').trim(),
     }, 'cat', 'Create category');
-    return json({ ok: true, category }, 201);
+    return json({ ok: true, category: newCategory }, 201);
   } catch {
     return error('Failed to create category.', 500);
+  }
+}
+
+export async function PUT(req, { params }) {
+  try {
+    const { response } = await requireAdminOrResponse();
+    if (response) return response;
+    const body = await req.json().catch(() => ({}));
+    const allowed = ['name', 'slug', 'description', 'image', 'enabled', 'displayOrder', 'seoTitle', 'seoDescription'];
+    const patch = {};
+    allowed.forEach((k) => { if (k in body) patch[k] = body[k]; });
+    if ('displayOrder' in patch) patch.displayOrder = Math.max(0, Math.floor(Number(patch.displayOrder || 0)));
+    const { id } = await params;
+    // Prevent changing slug to one that already exists
+    if (patch.slug) {
+      const categories = await getCollection('categories.json');
+      const conflicting = categories.find((c) => String(c.slug) === patch.slug && c.id !== id);
+      if (conflicting) return error(`A category with slug "${patch.slug}" already exists.`);
+    }
+    const updated = await updateRecord('categories.json', id, patch, `Update category ${id}`);
+    if (!updated) return error('Category not found.', 404);
+    return json({ ok: true, category: updated });
+  } catch {
+    return error('Failed to update category.', 500);
+  }
+}
+
+export async function DELETE(req, { params }) {
+  try {
+    const { response } = await requireAdminOrResponse();
+    if (response) return response;
+    const { id } = await params;
+    // Check for product references before deleting
+    const products = await getCollection('products.json');
+    const referencedByProduct = products.some((p) => String(p.category) === id || String(p.categoryLabel) === id);
+    if (referencedByProduct) return error('Cannot delete category: products are assigned to this category. Reassign or delete those products first.', 400);
+    const ok = await deleteRecord('categories.json', id, `Delete category ${id}`);
+    if (!ok) return error('Category not found.', 404);
+    return json({ ok: true });
+  } catch {
+    return error('Failed to delete category.', 500);
   }
 }
 
