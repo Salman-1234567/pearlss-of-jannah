@@ -1640,5 +1640,32 @@
     "seoDescription": "Shop Product 51 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:26:56.065Z",
     "updatedAt": "2026-12-17T12:26:56.065Z"
+  },
+  {
+    "id": "pp-52",
+    "name": "Product 52",
+    "slug": "product-52",
+    "category": "clutch",
+    "categoryLabel": "Clutch",
+    "price": 800,
+    "originalPrice": 800,
+    "salePrice": 600,
+    "badge": null,
+    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Refined finishing touches for special moments.",
+    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-52.jpeg",
+    "images": [
+      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-52.jpeg"
+    ],
+    "alt": "Pearl handbag 52",
+    "sku": "PP-IMP-052",
+    "stock": 22,
+    "enabled": true,
+    "isNew": false,
+    "isBestseller": false,
+    "displayOrder": 52,
+    "seoTitle": "Product 52 | Pearl Purse",
+    "seoDescription": "Shop Product 52 by Pearl Purse. A handmade pearl/beaded handbag.",
+    "createdAt": "2026-12-17T12:27:01.570Z",
+    "updatedAt": "2026-12-17T12:27:01.570Z"
   }
 ]
