@@ -1397,5 +1397,32 @@
     "seoDescription": "Shop Product 42 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:26:04.978Z",
     "updatedAt": "2026-12-17T12:26:04.978Z"
+  },
+  {
+    "id": "pp-43",
+    "name": "Product 43",
+    "slug": "product-43",
+    "category": "sling",
+    "categoryLabel": "Sling Bag",
+    "price": 800,
+    "originalPrice": 800,
+    "salePrice": 600,
+    "badge": null,
+    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Hands-free style for life on the move.",
+    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-43.jpeg",
+    "images": [
+      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-43.jpeg"
+    ],
+    "alt": "Pearl handbag 43",
+    "sku": "PP-IMP-043",
+    "stock": 13,
+    "enabled": true,
+    "isNew": false,
+    "isBestseller": false,
+    "displayOrder": 43,
+    "seoTitle": "Product 43 | Pearl Purse",
+    "seoDescription": "Shop Product 43 by Pearl Purse. A handmade pearl/beaded handbag.",
+    "createdAt": "2026-12-17T12:26:09.258Z",
+    "updatedAt": "2026-12-17T12:26:09.258Z"
   }
 ]
