@@ -9,6 +9,8 @@ export async function GET(req) {
     const { searchParams } = new URL(req.url);
     const includeDisabled = searchParams.get('includeDisabled') === 'true';
     const { session, response } = await requireAdminOrResponse();
+    // Diagnostic: API called, method, includeDisabled flag
+    console.log('[PRODUCTS GET] includeDisabled=%s session=%s'.replace(/\n/g, ''), includeDisabled, !!session);
     let products = await getCollection('products.json');
     if (!includeDisabled || !session) {
       products = products.filter((p) => p.enabled !== false);
@@ -32,7 +34,6 @@ export async function POST(req) {
     const { response } = await requireAdminOrResponse();
     if (response) return response;
     const body = await req.json().catch(() => ({}));
-
     if (!body.name || !String(body.name).trim()) return error('Product name is required.');
     const prices = normalizeProductPrices({
       regularPrice: body.regularPrice ?? body.originalPrice ?? body.price,
@@ -64,8 +65,13 @@ export async function POST(req) {
       seoDescription: String(body.seoDescription || '').trim(),
     }, 'pp', 'Create product');
 
+    // Diagnostic: product created successfully
+    console.log('[PRODUCTS POST] created id=%s name=%s'.replace(/\n/g, '', product.id || 'N/A', product.name || 'N/A'));
+
     return json({ ok: true, product }, 201);
   } catch (e) {
+    // Diagnostic: product creation failed
+    console.log('[PRODUCTS POST] failed: %s'.replace(/\n/g, '', (e.message || '').slice(0, 100)));
     return error('Failed to create product.', 500);
   }
 }

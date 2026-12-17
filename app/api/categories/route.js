@@ -5,6 +5,8 @@ export const dynamic = 'force-dynamic';
 export async function GET() {
   try {
     let categories = await getCollection('categories.json');
+    // Diagnostic: categories load attempt
+    console.log('[CATEGORIES GET] count=%s'.replace(/\n/g, '', categories ? categories.length : 0));
     const { session } = await requireAdminOrResponse();
     if (!session) categories = categories.filter((c) => c.enabled !== false);
     categories.sort((a, b) => asNumber(a.displayOrder, 99) - asNumber(b.displayOrder, 99));
@@ -37,8 +39,14 @@ export async function POST(req) {
       seoTitle: String(body.seoTitle || '').trim(),
       seoDescription: String(body.seoDescription || '').trim(),
     }, 'cat', 'Create category');
+
+    // Diagnostic: category created successfully
+    console.log('[CATEGORIES POST] created slug=%s name=%s'.replace(/\n/g, '', slug, newCategory.name));
+
     return json({ ok: true, category: newCategory }, 201);
-  } catch {
+  } catch (e) {
+    // Diagnostic: category creation failed
+    console.log('[CATEGORIES POST] failed: %s'.replace(/\n/g, '', (e.message || '').slice(0, 100)));
     return error('Failed to create category.', 500);
   }
 }
@@ -83,4 +91,3 @@ export async function DELETE(req, { params }) {
     return error('Failed to delete category.', 500);
   }
 }
-
