@@ -173,8 +173,8 @@
     "category": "tote",
     "categoryLabel": "Pearl Bag",
     "regularPrice": 1800,
-    "salePrice": 1750,
-    "price": 1750,
+    "salePrice": 1500,
+    "price": 1500,
     "originalPrice": 1800,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
@@ -193,7 +193,7 @@
     "seoDescription": "Discover the Opulent Pearl Shopper Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-008",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-23T10:04:47.360Z"
+    "updatedAt": "2026-12-23T10:05:44.706Z"
   },
   {
     "name": "Graceful Pearl Market Tote",
