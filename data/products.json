@@ -213,11 +213,11 @@
   },
   {
     "id": "pp-3",
-    "name": "Product 3",
+    "name": "Product -3",
     "slug": "product-3",
     "category": "sling",
     "categoryLabel": "Sling Bag",
-    "price": 800,
+    "price": 600,
     "originalPrice": 800,
     "salePrice": 600,
     "badge": "Bestseller",
@@ -236,7 +236,8 @@
     "seoTitle": "Product 3 | Pearl Purse",
     "seoDescription": "Shop Product 3 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:23:00.260Z",
-    "updatedAt": "2026-12-17T12:23:00.260Z"
+    "updatedAt": "2026-12-23T05:46:33.007Z",
+    "regularPrice": 800
   },
   {
     "id": "pp-4",
