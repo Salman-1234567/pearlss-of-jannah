@@ -116,10 +116,10 @@
     "slug": "luxe-pearl-weekend-tote",
     "category": "tote",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2200,
+    "salePrice": 1600,
+    "price": 1600,
+    "originalPrice": 2200,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-6.jpeg",
@@ -137,7 +137,7 @@
     "seoDescription": "Discover the Luxe Pearl Weekend Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-006",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-23T06:30:27.425Z"
+    "updatedAt": "2026-12-23T10:06:36.173Z"
   },
   {
     "name": "Radiant Pearl Office Tote",
