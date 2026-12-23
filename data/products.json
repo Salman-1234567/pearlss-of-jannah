@@ -9,9 +9,9 @@
     "originalPrice": 3699,
     "badge": "New",
     "description": "A structured shoulder silhouette with warm tones and timeless appeal.",
-    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&h=1125&q=80",
+    "image": "/uploads/products/1797508761792-whatsapp-image-2026-12-10-at-3-32-33-pm--1-.webp",
     "images": [
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&h=1125&q=80"
+      "/uploads/products/1797508761792-whatsapp-image-2026-12-10-at-3-32-33-pm--1-.webp"
     ],
     "alt": "Elegant shoulder handbag in warm tones",
     "sku": "PP-SHO-001",
@@ -23,7 +23,8 @@
     "seoTitle": "The Sienna Shoulder | Pearl Purse",
     "seoDescription": "Shop The Sienna Shoulder by Pearl Purse. A structured shoulder silhouette with warm tones.",
     "regularPrice": 3699,
-    "salePrice": 2999
+    "salePrice": 2999,
+    "updatedAt": "2026-12-23T05:50:40.914Z"
   },
   {
     "id": "pp-04",
