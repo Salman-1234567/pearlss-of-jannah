@@ -238,33 +238,6 @@
     "updatedAt": "2026-12-17T11:57:43.266Z"
   },
   {
-    "id": "pp-1",
-    "name": "Product 1",
-    "slug": "product-1",
-    "category": "tote",
-    "categoryLabel": "Tote Bag",
-    "price": 800,
-    "originalPrice": 800,
-    "salePrice": 600,
-    "badge": "Bestseller",
-    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Spacious silhouettes for everyday elegance.",
-    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-1.webp",
-    "images": [
-      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-1.webp"
-    ],
-    "alt": "Pearl handbag 1",
-    "sku": "PP-IMP-001",
-    "stock": 11,
-    "enabled": true,
-    "isNew": true,
-    "isBestseller": false,
-    "displayOrder": 1,
-    "seoTitle": "Product 1 | Pearl Purse",
-    "seoDescription": "Shop Product 1 by Pearl Purse. A handmade pearl/beaded handbag.",
-    "createdAt": "2026-12-17T12:22:51.137Z",
-    "updatedAt": "2026-12-17T12:22:51.137Z"
-  },
-  {
     "id": "pp-2",
     "name": "Product 2",
     "slug": "product-2",
@@ -1856,33 +1829,6 @@
     "seoDescription": "Shop Product 60 by Pearl Purse. A handmade pearl/beaded handbag.",
     "createdAt": "2026-12-17T12:27:41.487Z",
     "updatedAt": "2026-12-17T12:27:41.487Z"
-  },
-  {
-    "id": "pp-1",
-    "name": "Product 1",
-    "slug": "product-1",
-    "category": "tote",
-    "categoryLabel": "Tote Bag",
-    "price": 800,
-    "originalPrice": 800,
-    "salePrice": 600,
-    "badge": "Bestseller",
-    "description": "A beautifully crafted pearl/beaded handbag featuring elegant design and premium materials. Spacious silhouettes for everyday elegance.",
-    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-1.webp",
-    "images": [
-      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-1.webp"
-    ],
-    "alt": "Pearl handbag 1",
-    "sku": "PP-IMP-001",
-    "stock": 11,
-    "enabled": true,
-    "isNew": true,
-    "isBestseller": false,
-    "displayOrder": 1,
-    "seoTitle": "Product 1 | Pearl Purse",
-    "seoDescription": "Shop Product 1 by Pearl Purse. A handmade pearl/beaded handbag.",
-    "createdAt": "2026-12-17T12:27:57.468Z",
-    "updatedAt": "2026-12-17T12:27:57.468Z"
   },
   {
     "id": "pp-2",
