@@ -1,33 +1,5 @@
 [
   {
-    "name": "Pearl Beaded Black Tote Bag",
-    "slug": "pearl-beaded-black-tote-bag",
-    "category": "tote",
-    "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
-    "badge": "Bestseller",
-    "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
-    "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-1.webp",
-    "images": [
-      "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-1.webp"
-    ],
-    "alt": "Product 1 handbag",
-    "sku": "PP-IMP-001",
-    "stock": 11,
-    "enabled": true,
-    "isNew": false,
-    "isBestseller": true,
-    "displayOrder": 1,
-    "seoTitle": "Pearl Beaded Black Tote Bag | Pearls of Jannah",
-    "seoDescription": "Discover the Pearl Beaded Black Tote Bag by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
-    "id": "pp-imp-001",
-    "createdAt": "2026-12-23T06:30:27.403Z",
-    "updatedAt": "2026-12-23T06:30:27.403Z"
-  },
-  {
     "name": "Premium Pearl Everyday Tote",
     "slug": "premium-pearl-everyday-tote",
     "category": "tote",
