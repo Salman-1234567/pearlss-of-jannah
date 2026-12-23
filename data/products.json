@@ -26,32 +26,6 @@
     "salePrice": 2999
   },
   {
-    "id": "pp-03",
-    "name": "The Noir Sling",
-    "slug": "the-noir-sling",
-    "category": "sling",
-    "categoryLabel": "Sling Bag",
-    "price": 2499,
-    "originalPrice": 3199,
-    "badge": "Sale",
-    "description": "A compact sling that carries your essentials with polished ease.",
-    "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=900&h=1125&q=80",
-    "images": [
-      "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=900&h=1125&q=80"
-    ],
-    "alt": "Classic sling handbag",
-    "sku": "PP-SLI-001",
-    "stock": 15,
-    "enabled": true,
-    "isNew": true,
-    "isBestseller": false,
-    "displayOrder": 3,
-    "seoTitle": "The Noir Sling | Pearl Purse",
-    "seoDescription": "Shop The Noir Sling by Pearl Purse. A compact sling for polished everyday ease.",
-    "regularPrice": 3199,
-    "salePrice": 2499
-  },
-  {
     "id": "pp-04",
     "name": "The Pearl Clutch",
     "slug": "the-pearl-clutch",
