@@ -42,5 +42,18 @@
     "id": "cat-mxrbemmr-ky15f",
     "createdAt": "2026-12-17T08:46:12.243Z",
     "updatedAt": "2026-12-17T11:28:47.230Z"
+  },
+  {
+    "name": "Pearl Bag",
+    "slug": "pearl-bag",
+    "description": "",
+    "image": "/uploads/products/1798005064116-whatsapp-image-2026-12-10-at-3-32-32-pm.webp",
+    "enabled": true,
+    "displayOrder": 99,
+    "seoTitle": "",
+    "seoDescription": "",
+    "id": "cat-my1iqqdd-jxx9t",
+    "createdAt": "2026-12-24T12:09:16.033Z",
+    "updatedAt": "2026-12-24T12:09:16.033Z"
   }
 ]
