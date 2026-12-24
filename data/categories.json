@@ -20,5 +20,18 @@
     "id": "cat-my1iqqdd-jxx9t",
     "createdAt": "2026-12-24T12:09:16.033Z",
     "updatedAt": "2026-12-24T12:09:16.033Z"
+  },
+  {
+    "name": "demo",
+    "slug": "demo",
+    "description": "",
+    "image": "",
+    "enabled": true,
+    "displayOrder": 99,
+    "seoTitle": "",
+    "seoDescription": "",
+    "id": "cat-my1iym9a-5hfef",
+    "createdAt": "2026-12-24T12:15:23.950Z",
+    "updatedAt": "2026-12-24T12:15:23.950Z"
   }
 ]
