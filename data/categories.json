@@ -9,19 +9,6 @@
     "displayOrder": 1
   },
   {
-    "name": "DEMO",
-    "slug": "demo",
-    "description": "",
-    "image": "",
-    "enabled": true,
-    "displayOrder": 99,
-    "seoTitle": "",
-    "seoDescription": "",
-    "id": "cat-mxohjuvm-j5i78",
-    "createdAt": "2026-12-15T09:14:55.378Z",
-    "updatedAt": "2026-12-15T09:14:55.378Z"
-  },
-  {
     "name": "Pearl Bag",
     "slug": "pearl-bag",
     "description": "",
