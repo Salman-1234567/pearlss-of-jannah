@@ -5,8 +5,8 @@
     "category": "pearl-bag",
     "categoryLabel": "Pearl Bag",
     "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
+    "salePrice": 500,
+    "price": 500,
     "originalPrice": 800,
     "badge": "Bestseller",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
@@ -16,7 +16,7 @@
     ],
     "alt": "Product 2 handbag",
     "sku": "PP-IMP-002",
-    "stock": 12,
+    "stock": 3,
     "enabled": true,
     "isNew": false,
     "isBestseller": true,
@@ -25,7 +25,7 @@
     "seoDescription": "Discover the Premium Pearl Everyday Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-002",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-24T12:10:17.981Z"
+    "updatedAt": "2026-12-25T12:02:51.709Z"
   },
   {
     "name": "Elegant Pearl Studio Tote",
