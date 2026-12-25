@@ -30,5 +30,68 @@
     "stockDeducted": true,
     "whatsappStatus": "Confirmed by admin",
     "confirmedAt": "2026-12-15T12:13:17.144Z"
+  },
+  {
+    "id": "order-my2y46th-px9v9",
+    "orderId": "PPWA0044429310",
+    "source": "WhatsApp",
+    "customerName": "Salman Furniturewala",
+    "mobile": "7303321019",
+    "phone": "7303321019",
+    "whatsapp": "7303321019",
+    "email": "salmanfurniturewala888@gmail.com",
+    "houseNumber": "0001",
+    "street": "joi",
+    "area": "dsdfs",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400003",
+    "landmark": "",
+    "address": "0001, joi, dsdfs, Mumbai, Maharashtra - 400003",
+    "items": [
+      {
+        "id": "pp-imp-098",
+        "name": "Wonderous Pearl Clutch Case",
+        "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-98.jpeg",
+        "qty": 1,
+        "regularPrice": 800,
+        "salePrice": 600,
+        "price": 600,
+        "lineTotal": 600
+      },
+      {
+        "id": "pp-imp-011",
+        "name": "Regal Pearl City Tote",
+        "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-11.jpeg",
+        "qty": 1,
+        "regularPrice": 800,
+        "salePrice": 600,
+        "price": 600,
+        "lineTotal": 600
+      },
+      {
+        "id": "pp-imp-014",
+        "name": "Cherished Pearl Resort Tote",
+        "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-14.jpeg",
+        "qty": 1,
+        "regularPrice": 800,
+        "salePrice": 600,
+        "price": 600,
+        "lineTotal": 600
+      }
+    ],
+    "subtotal": 1800,
+    "shipping": 0,
+    "total": 1800,
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Pending",
+    "status": "Awaiting WhatsApp Confirmation",
+    "whatsappStatus": "Awaiting Confirmation",
+    "notes": "",
+    "submissionSignature": "{\"mobile\":\"7303321019\",\"email\":\"salmanfurniturewala888@gmail.com\",\"total\":1800,\"items\":\"pp-imp-011:1,pp-imp-014:1,pp-imp-098:1\"}",
+    "createdAt": "2026-12-25T12:07:24.293Z",
+    "updatedAt": "2026-12-25T12:07:24.293Z",
+    "whatsappMessage": "Hello Pearl Purse! I would like to place an order.\n\n*ORDER DETAILS*\nOrder Reference: PPWA0044429310\n\n*CUSTOMER DETAILS*\nName: Salman Furniturewala\nMobile: 7303321019\nWhatsApp: 7303321019\n\n*DELIVERY ADDRESS*\nHouse/Flat: 0001\nBuilding/Street: joi\nArea: dsdfs\nCity: Mumbai\nState: Maharashtra\nPincode: 400003\nLandmark: \n\n*PRODUCT DETAILS*\nWonderous Pearl Clutch Case\n  Qty: 1 | Sale price: ₹600 | Line total: ₹600\n\nRegal Pearl City Tote\n  Qty: 1 | Sale price: ₹600 | Line total: ₹600\n\nCherished Pearl Resort Tote\n  Qty: 1 | Sale price: ₹600 | Line total: ₹600\n\nSubtotal: ₹₹1,800\nShipping: ₹₹0\n*TOTAL AMOUNT: ₹₹1,800*\n\nPayment Method: Cash on Delivery\n\nPlease confirm my order and delivery availability.\n\nThank you!",
+    "whatsappUrl": "https://wa.me/919966621021?text=Hello%20Pearl%20Purse!%20I%20would%20like%20to%20place%20an%20order.%0A%0A*ORDER%20DETAILS*%0AOrder%20Reference%3A%20PPWA0044429310%0A%0A*CUSTOMER%20DETAILS*%0AName%3A%20Salman%20Furniturewala%0AMobile%3A%207303321019%0AWhatsApp%3A%207303321019%0A%0A*DELIVERY%20ADDRESS*%0AHouse%2FFlat%3A%200001%0ABuilding%2FStreet%3A%20joi%0AArea%3A%20dsdfs%0ACity%3A%20Mumbai%0AState%3A%20Maharashtra%0APincode%3A%20400003%0ALandmark%3A%20%0A%0A*PRODUCT%20DETAILS*%0AWonderous%20Pearl%20Clutch%20Case%0A%20%20Qty%3A%201%20%7C%20Sale%20price%3A%20%E2%82%B9600%20%7C%20Line%20total%3A%20%E2%82%B9600%0A%0ARegal%20Pearl%20City%20Tote%0A%20%20Qty%3A%201%20%7C%20Sale%20price%3A%20%E2%82%B9600%20%7C%20Line%20total%3A%20%E2%82%B9600%0A%0ACherished%20Pearl%20Resort%20Tote%0A%20%20Qty%3A%201%20%7C%20Sale%20price%3A%20%E2%82%B9600%20%7C%20Line%20total%3A%20%E2%82%B9600%0A%0ASubtotal%3A%20%E2%82%B9%E2%82%B91%2C800%0AShipping%3A%20%E2%82%B9%E2%82%B90%0A*TOTAL%20AMOUNT%3A%20%E2%82%B9%E2%82%B91%2C800*%0A%0APayment%20Method%3A%20Cash%20on%20Delivery%0A%0APlease%20confirm%20my%20order%20and%20delivery%20availability.%0A%0AThank%20you!"
   }
 ]
