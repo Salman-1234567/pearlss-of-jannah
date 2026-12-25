@@ -24,7 +24,7 @@
     "charge": 99
   },
   "whatsappSettings": {
-    "number": "917303321019",
+    "number": "919966621021",
     "orderMessageTemplate": "Hello Pearl Purse! I would like to place an order.\n\n*ORDER DETAILS*\nOrder Reference: {ORDER_ID}\n\n*CUSTOMER DETAILS*\nName: {CUSTOMER_NAME}\nMobile: {MOBILE_NUMBER}\nWhatsApp: {WHATSAPP_NUMBER}\n\n*DELIVERY ADDRESS*\nHouse/Flat: {HOUSE_NUMBER}\nBuilding/Street: {STREET}\nArea: {AREA}\nCity: {CITY}\nState: {STATE}\nPincode: {PINCODE}\nLandmark: {LANDMARK}\n\n*PRODUCT DETAILS*\n{PRODUCT_LIST}\n\nSubtotal: ₹{SUBTOTAL}\nShipping: ₹{SHIPPING}\n*TOTAL AMOUNT: ₹{TOTAL}*\n\nPayment Method: Cash on Delivery\n\nPlease confirm my order and delivery availability.\n\nThank you!",
     "enquiryMessage": "Hello Pearl Purse! I am interested in {PRODUCT_NAME}. Please share availability and delivery details.",
     "floatingButton": {
