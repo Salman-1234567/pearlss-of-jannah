@@ -786,12 +786,12 @@
   {
     "name": "Elegant Pearl Shoulder Silhouette",
     "slug": "elegant-pearl-shoulder-silhouette",
-    "category": "shoulder",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2500,
+    "salePrice": 1800,
+    "price": 1800,
+    "originalPrice": 2500,
     "badge": "Sale",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-30.jpeg",
@@ -809,7 +809,7 @@
     "seoDescription": "Discover the Elegant Pearl Shoulder Silhouette by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-030",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:17:56.674Z"
   },
   {
     "name": "Premium Pearl Shoulder Purse",
