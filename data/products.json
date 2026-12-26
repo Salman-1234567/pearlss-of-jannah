@@ -1542,12 +1542,12 @@
   {
     "name": "Sophisticated Pearl Wrap Sling",
     "slug": "sophisticated-pearl-wrap-sling",
-    "category": "sling",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2600,
+    "salePrice": 1800,
+    "price": 1800,
+    "originalPrice": 2600,
     "badge": "",
     "description": "A compact sling that carries your essentials with polished ease, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-57.jpeg",
@@ -1565,7 +1565,7 @@
     "seoDescription": "Discover the Sophisticated Pearl Wrap Sling by Pearls of Jannah. Compact sling that carries your essentials with polished ease. Pearl purse design with refined finish. Shop online today.",
     "id": "pp-imp-057",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:33:09.653Z"
   },
   {
     "name": "Luxe Pearl Minimal Sling",
