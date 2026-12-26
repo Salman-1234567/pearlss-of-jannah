@@ -2046,12 +2046,12 @@
   {
     "name": "Blessed Pearl Flip Sling",
     "slug": "blessed-pearl-flip-sling",
-    "category": "sling",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2800,
+    "salePrice": 1900,
+    "price": 1900,
+    "originalPrice": 2800,
     "badge": "New",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-75.jpeg",
@@ -2069,7 +2069,7 @@
     "seoDescription": "Discover the Blessed Pearl Flip Sling by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-075",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:38:38.996Z"
   },
   {
     "name": "Heavenly Pearl Pearl Sling",
