@@ -198,12 +198,12 @@
   {
     "name": "Graceful Pearl Market Tote",
     "slug": "graceful-pearl-market-tote",
-    "category": "tote",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 4500,
+    "salePrice": 3300,
+    "price": 3300,
+    "originalPrice": 4500,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-9.jpeg",
@@ -221,7 +221,7 @@
     "seoDescription": "Discover the Graceful Pearl Market Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-009",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-23T06:30:27.425Z"
+    "updatedAt": "2026-12-26T07:05:54.909Z"
   },
   {
     "name": "Majestic Pearl Beach Tote",
