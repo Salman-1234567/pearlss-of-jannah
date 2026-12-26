@@ -1374,12 +1374,12 @@
   {
     "name": "Heavenly Pearl Logo Shoulder",
     "slug": "heavenly-pearl-logo-shoulder",
-    "category": "sling",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 2200,
-    "salePrice": 1600,
-    "price": 1600,
-    "originalPrice": 2200,
+    "regularPrice": 4000,
+    "salePrice": 2800,
+    "price": 2800,
+    "originalPrice": 4000,
     "badge": "",
     "description": "A structured shoulder silhouette with timeless appeal, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-51.jpeg",
@@ -1397,7 +1397,7 @@
     "seoDescription": "Discover the Heavenly Pearl Logo Shoulder by Pearls of Jannah. Structured shoulder silhouette with timeless appeal and premium pearl accents. Elegant design for daily elegance. Shop online today.",
     "id": "pp-imp-051",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T10:07:33.992Z"
+    "updatedAt": "2026-12-26T07:30:30.882Z"
   },
   {
     "name": "Angelic Pearl Stud Shoulder",
