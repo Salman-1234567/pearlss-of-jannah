@@ -284,10 +284,10 @@
     "slug": "exquisite-pearl-evening-tote",
     "category": "tote",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3300,
+    "salePrice": 2200,
+    "price": 2200,
+    "originalPrice": 3300,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-12.jpeg",
@@ -305,7 +305,7 @@
     "seoDescription": "Discover the Exquisite Pearl Evening Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-012",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-23T06:30:27.425Z"
+    "updatedAt": "2026-12-26T07:08:14.995Z"
   },
   {
     "name": "Timeless Pearl Weekender",
