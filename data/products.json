@@ -1514,12 +1514,12 @@
   {
     "name": "Premium Pearl Shoulder Sling",
     "slug": "premium-pearl-shoulder-sling",
-    "category": "sling",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3700,
+    "salePrice": 2200,
+    "price": 2200,
+    "originalPrice": 3700,
     "badge": "",
     "description": "A compact sling that carries your essentials with polished ease, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-56.jpeg",
@@ -1537,7 +1537,7 @@
     "seoDescription": "Discover the Premium Pearl Shoulder Sling by Pearls of Jannah. Compact sling that carries your essentials with polished ease. Pearl purse design with refined finish. Shop online today.",
     "id": "pp-imp-056",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:32:46.269Z"
   },
   {
     "name": "Sophisticated Pearl Wrap Sling",
