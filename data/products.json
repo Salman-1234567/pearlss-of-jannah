@@ -590,12 +590,12 @@
   {
     "name": "Blessed Pearl Carry-all",
     "slug": "blessed-pearl-carry-all",
-    "category": "tote",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2000,
+    "salePrice": 1300,
+    "price": 1300,
+    "originalPrice": 2000,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-23.jpeg",
@@ -613,7 +613,7 @@
     "seoDescription": "Discover the Blessed Pearl Carry-all by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-023",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:15:15.685Z"
   },
   {
     "name": "Heavenly Pearl Shopper",
