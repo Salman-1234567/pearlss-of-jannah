@@ -1402,12 +1402,12 @@
   {
     "name": "Angelic Pearl Stud Shoulder",
     "slug": "angelic-pearl-stud-shoulder",
-    "category": "sling",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3800,
+    "salePrice": 2900,
+    "price": 2900,
+    "originalPrice": 3800,
     "badge": "",
     "description": "A compact sling that carries your essentials with polished ease, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-52.jpeg",
@@ -1425,7 +1425,7 @@
     "seoDescription": "Discover the Angelic Pearl Stud Shoulder by Pearls of Jannah. Compact sling that carries your essentials with polished ease. Pearl purse design with refined finish. Shop online today.",
     "id": "pp-imp-052",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:31:08.703Z"
   },
   {
     "name": "Pearl Compact Sling Bag",
