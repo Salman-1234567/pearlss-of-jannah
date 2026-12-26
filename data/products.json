@@ -1906,12 +1906,12 @@
   {
     "name": "Angelic Pearl Loop Sling",
     "slug": "angelic-pearl-loop-sling",
-    "category": "sling",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3000,
+    "salePrice": 2000,
+    "price": 2000,
+    "originalPrice": 3000,
     "badge": "Sale",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-70.jpeg",
@@ -1929,7 +1929,7 @@
     "seoDescription": "Discover the Angelic Pearl Loop Sling by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-070",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:37:12.535Z"
   },
   {
     "name": "Blessed Pearl Snap Sling",
