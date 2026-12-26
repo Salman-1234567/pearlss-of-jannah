@@ -1290,12 +1290,12 @@
   {
     "name": "Wonderous Pearl Turn-lock Shoulder",
     "slug": "wonderous-pearl-turn-lock-shoulder",
-    "category": "shoulder",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2000,
+    "salePrice": 1300,
+    "price": 1300,
+    "originalPrice": 2000,
     "badge": "",
     "description": "A structured shoulder silhouette with timeless appeal, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-48.jpeg",
@@ -1313,7 +1313,7 @@
     "seoDescription": "Discover the Wonderous Pearl Turn-lock Shoulder by Pearls of Jannah. Structured shoulder silhouette with timeless appeal and premium pearl accents. Elegant design for daily elegance. Shop online today.",
     "id": "pp-imp-048",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:29:16.554Z"
   },
   {
     "name": "Miraculous Pearl Shoulder Bag",
