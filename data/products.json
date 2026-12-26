@@ -256,10 +256,10 @@
     "slug": "regal-pearl-city-tote",
     "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 4500,
+    "salePrice": 3500,
+    "price": 3500,
+    "originalPrice": 4500,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-11.jpeg",
@@ -277,7 +277,7 @@
     "seoDescription": "Discover the Regal Pearl City Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-011",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-24T12:16:45.418Z"
+    "updatedAt": "2026-12-26T07:07:52.407Z"
   },
   {
     "name": "Exquisite Pearl Evening Tote",
