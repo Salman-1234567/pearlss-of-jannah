@@ -982,12 +982,12 @@
   {
     "name": "Majestic Pearl Top-handle Shoulder",
     "slug": "majestic-pearl-top-handle-shoulder",
-    "category": "shoulder",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2500,
+    "salePrice": 1900,
+    "price": 1900,
+    "originalPrice": 2500,
     "badge": "",
     "description": "A structured shoulder silhouette with timeless appeal, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-37.jpeg",
@@ -1005,7 +1005,7 @@
     "seoDescription": "Discover the Majestic Pearl Top-handle Shoulder by Pearls of Jannah. Structured shoulder silhouette with timeless appeal and premium pearl accents. Elegant design for daily elegance. Shop online today.",
     "id": "pp-imp-037",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:24:50.839Z"
   },
   {
     "name": "Regal Pearl Chain-Shoulder",
