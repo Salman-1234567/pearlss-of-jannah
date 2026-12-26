@@ -534,12 +534,12 @@
   {
     "name": "Wonderous Pearl Everyday Tote",
     "slug": "wonderous-pearl-everyday-tote",
-    "category": "tote",
+    "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 1700,
+    "salePrice": 1100,
+    "price": 1100,
+    "originalPrice": 1700,
     "badge": "",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-21.jpeg",
@@ -557,7 +557,7 @@
     "seoDescription": "Discover the Wonderous Pearl Everyday Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-021",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-26T07:13:08.900Z"
   },
   {
     "name": "Miraculous Pearl Tote Bag",
