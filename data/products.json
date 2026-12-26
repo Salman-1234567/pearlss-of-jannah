@@ -228,10 +228,10 @@
     "slug": "majestic-pearl-beach-tote",
     "category": "pearl bags",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 2200,
-    "salePrice": 1600,
-    "price": 1600,
-    "originalPrice": 2200,
+    "regularPrice": 4500,
+    "salePrice": 3300,
+    "price": 3300,
+    "originalPrice": 4500,
     "badge": "Sale",
     "description": "A spacious everyday tote in premium finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-10.jpeg",
@@ -249,7 +249,7 @@
     "seoDescription": "Discover the Majestic Pearl Beach Tote by Pearls of Jannah. Spacious everyday tote in premium finish with elegant pearl detailing, made for effortless elegance. Shop online today.",
     "id": "pp-imp-010",
     "createdAt": "2026-12-23T06:30:27.425Z",
-    "updatedAt": "2026-12-24T12:17:39.696Z"
+    "updatedAt": "2026-12-26T07:07:10.291Z"
   },
   {
     "name": "Regal Pearl City Tote",
