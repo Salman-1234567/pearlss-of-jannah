@@ -2299,10 +2299,10 @@
     "name": "Radiant Pearl Pearl Clutch",
     "slug": "radiant-pearl-pearl-clutch",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3700,
+    "salePrice": 2200,
+    "price": 2200,
+    "originalPrice": 3700,
     "badge": "",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-84.jpeg",
@@ -2320,7 +2320,7 @@
     "seoDescription": "Discover the Radiant Pearl Pearl Clutch by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-084",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z",
+    "updatedAt": "2026-12-28T14:28:51.704Z",
     "category": "clutch"
   },
   {
