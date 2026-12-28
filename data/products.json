@@ -1572,10 +1572,10 @@
     "slug": "luxe-pearl-minimal-sling",
     "category": "sling",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2800,
+    "salePrice": 1800,
+    "price": 1800,
+    "originalPrice": 2800,
     "badge": "",
     "description": "A compact sling that carries your essentials with polished ease, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-58.jpeg",
@@ -1593,7 +1593,7 @@
     "seoDescription": "Discover the Luxe Pearl Minimal Sling by Pearls of Jannah. Compact sling that carries your essentials with polished ease. Pearl purse design with refined finish. Shop online today.",
     "id": "pp-imp-058",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-28T14:19:59.616Z"
   },
   {
     "name": "Radiant Pearl Adjustable Sling",
