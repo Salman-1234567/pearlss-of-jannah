@@ -2243,10 +2243,10 @@
     "name": "Sophisticated Pearl Wristlet",
     "slug": "sophisticated-pearl-wristlet",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2500,
+    "salePrice": 1700,
+    "price": 1700,
+    "originalPrice": 2500,
     "badge": "",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-82.jpeg",
@@ -2264,7 +2264,7 @@
     "seoDescription": "Discover the Sophisticated Pearl Wristlet by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-082",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z",
+    "updatedAt": "2026-12-28T14:27:34.181Z",
     "category": "clutch"
   },
   {
