@@ -1236,10 +1236,10 @@
     "slug": "blessed-pearl-magnetic-shoulder",
     "category": "shoulder",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 1200,
+    "salePrice": 500,
+    "price": 500,
+    "originalPrice": 1200,
     "badge": "",
     "description": "A structured shoulder silhouette with timeless appeal, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-46.jpeg",
@@ -1257,7 +1257,7 @@
     "seoDescription": "Discover the Blessed Pearl Magnetic Shoulder by Pearls of Jannah. Structured shoulder silhouette with timeless appeal and premium pearl accents. Elegant design for daily elegance. Shop online today.",
     "id": "pp-imp-046",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-28T14:14:49.612Z"
   },
   {
     "name": "Miraculous Pearl Clasp Shoulder",
