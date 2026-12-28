@@ -1712,10 +1712,10 @@
     "slug": "regal-pearl-woven-sling",
     "category": "sling",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3400,
+    "salePrice": 2000,
+    "price": 2000,
+    "originalPrice": 3400,
     "badge": "",
     "description": "A compact sling that carries your essentials with polished ease, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-63.jpeg",
@@ -1733,7 +1733,7 @@
     "seoDescription": "Discover the Regal Pearl Woven Sling by Pearls of Jannah. Compact sling that carries your essentials with polished ease. Pearl purse design with refined finish. Shop online today.",
     "id": "pp-imp-063",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-28T14:20:27.135Z"
   },
   {
     "name": "Exquisite Pearl Fringe Sling",
