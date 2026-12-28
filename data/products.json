@@ -2439,10 +2439,10 @@
     "name": "Exquisite Pearl Pot Clutch",
     "slug": "exquisite-pearl-pot-clutch",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3400,
+    "salePrice": 2200,
+    "price": 2200,
+    "originalPrice": 3400,
     "badge": "",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-89.jpeg",
@@ -2460,8 +2460,8 @@
     "seoDescription": "Discover the Exquisite Pearl Pot Clutch by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-089",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z",
-    "category": "clutch"
+    "updatedAt": "2026-12-28T14:32:20.883Z",
+    "category": "pearl bags"
   },
   {
     "name": "Timeless Pearl Minaudière",
