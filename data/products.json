@@ -1936,10 +1936,10 @@
     "slug": "blessed-pearl-snap-sling",
     "category": "sling",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 3500,
+    "salePrice": 2500,
+    "price": 2500,
+    "originalPrice": 3500,
     "badge": "",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-71.jpeg",
@@ -1957,7 +1957,7 @@
     "seoDescription": "Discover the Blessed Pearl Snap Sling by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-071",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-28T14:24:02.019Z"
   },
   {
     "name": "Miraculous Pearl Clip Sling",
