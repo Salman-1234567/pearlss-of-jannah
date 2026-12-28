@@ -2104,10 +2104,10 @@
     "slug": "angelic-pearl-pearl-sling",
     "category": "clutch",
     "categoryLabel": "Pearl Bag",
-    "regularPrice": 800,
-    "salePrice": 600,
-    "price": 600,
-    "originalPrice": 800,
+    "regularPrice": 2400,
+    "salePrice": 1800,
+    "price": 1800,
+    "originalPrice": 2400,
     "badge": "",
     "description": "An evening clutch with a refined finish, made for effortless elegance. Pearl purse design.",
     "image": "https://raw.githubusercontent.com/Salman-1234567/pearlss-of-jannah/master/media/products/product-77.jpeg",
@@ -2125,7 +2125,7 @@
     "seoDescription": "Discover the Angelic Pearl Pearl Sling by Pearls of Jannah. Evening clutch with a refined finish, perfect for special moments. Premium pearl craftsmanship for elegant occasions. Shop online today.",
     "id": "pp-imp-077",
     "createdAt": "2026-12-23T06:30:27.427Z",
-    "updatedAt": "2026-12-23T06:30:27.427Z"
+    "updatedAt": "2026-12-28T14:25:47.973Z"
   },
   {
     "name": "Pearl Embellished Evening Clutch",
